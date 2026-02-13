@@ -1,0 +1,14 @@
+/*
+Theme Name: Custom Theme
+Theme URI: https://example.com
+Author: Jannel Salva
+Description: Custom theme built by Jannel Salva.
+Version: 1.1
+Text Domain: Jannel Salva-custom-theme
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
